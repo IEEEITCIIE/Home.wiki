@@ -1,3 +1,24 @@
+## Welcome to IEEE Technical Committee on Big Data
+## IEEE SIG on Big Data Intelligent Networking
+Chair: Ruidong Li, National Institute of Information and Communications Technology (NICT), Japan, Email: lrd@nict.go.jp \
+Vice-Chair: Houbing Song, Embry-Riddle Aeronautical University, USA, Email: houbing.song@erau.edu \
+Vice-Chair: Xiaoming Fu, Gottingen University, Germany, Email: fu@cs.uni-goettingen.de \
+Vice-Chair: Kui Wu, University of Victoria, Canada, Email: wkui@uvic.ca \
+Vice-Chair: Payam Barnaghi, University of Surrey, UK, Email: p.barnaghi@surrey.ac.uk \
+Vice-Chair: Zhou Su, Shanghai University, China, Email: zhousu@ieee.org \
+Vice-Chair: Constandinos Mavromoustakis, University of Nicosia, Cyprus, Email: mavromoustakis.c@unic.ac.cy \
+Advisor: Jiannong Cao, Hong Kong Polytechnic University, Hongkong, Email: csjcao@comp.polyu.edu.hk \
+Advisor: Hsiao-Hwa Chen, National Cheng Kung University, Taiwan, Email: hshwchen@mail.ncku.edu.tw \
+Advisor: Wenjing Lou, Virginia Tech, USA, Email: wjlou@vt.edu \
+Advisor: Chonggang Wang, Interdigital, USA, Email: cgwang@ieee.org \
+Advisor: Jie Wu, Temple University, USA, Email: jiewu@temple.edu \
+Advisor: Hitoshi Asaeda, National Institute of Information and Communications Technology (NICT), Japan, Email: asaeda@nict.go.jp 
+
+### Scope and Objectives
+
+Big data are transforming the world and open the era of the new paradigm for science discovery through data-driven approach. This paradigm also brings out great influences on networking research area. The current networks are designed based on the static end-to-end design principle, and their complexity has dramatically increased in the past several decades, which hinders the efficient and intelligent provision of big data services and makes it important and challenging to design network applications based on big data and in-network computation. That is, both networking for big data (e.g., collection, computation, analysis, and visualization) and big data analytics and in-network computation for networking applications (e.g. monitoring, routing, caching, and security) show great challenges for industries and academia.
+
+
 # **IEEE SIG on Intelligent Internet Edge (IIE)**
 
 Chair: Ruidong Li, National Institute of Information and Communications Technology (NICT), Japan, Email: lrd@nict.go.jp
