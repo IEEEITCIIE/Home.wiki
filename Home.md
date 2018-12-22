@@ -1,14 +1,14 @@
 ## IEEE SIG on Big Data Intelligent Networking
 Chair: Ruidong Li, National Institute of Information and Communications Technology (NICT), Japan, Email: lrd@nict.go.jp \
 Subarea-Chair: Michele Nogueira, Federal University of Paraná, Brazil, Email: michele.nogueira@ufpr.br \
-Subarea-Chair: Stefan Schmid, University of Vienna, Austria, Email: stefan_schmid@univie.ac.at \ 
-Subarea-Chair: Rongxing Lu, University of New Brunswick, Canada, Email: RLU1@unb.ca \ 
-Subarea-Chair: Alfredo Grieco, Politecnico di Bari, Italy, Email: alfredo.grieco@poliba.it \ 
-Subarea-Chair: Ka-cheong Leung, Hongkong University, Hongkong, Email: kcleung@eee.hku.hk  \ 
-Advisor: Nirwan Ansari, New Jersey Institute of Technology, USA, Email: Nirwan.Ansari@njit.edu \ 
-Advisor: Yuanyuan Yang, Stony Brook University, USA, Email: yuanyuan.yang@stonybrook.edu   \ 
-Advisor: Hitoshi Asaeda, National Institute of Information and Communications Technology (NICT), Japan, Email: asaeda@nict.go.jp    \ 
-Advisor: Dijiang Huang, Arizona State University, USA, Email: dijiang@asu.edu  \ 
+Subarea-Chair: Stefan Schmid, University of Vienna, Austria, Email: stefan_schmid@univie.ac.at \
+Subarea-Chair: Rongxing Lu, University of New Brunswick, Canada, Email: RLU1@unb.ca \
+Subarea-Chair: Alfredo Grieco, Politecnico di Bari, Italy, Email: alfredo.grieco@poliba.it \
+Subarea-Chair: Ka-cheong Leung, Hongkong University, Hongkong, Email: kcleung@eee.hku.hk \
+Advisor: Nirwan Ansari, New Jersey Institute of Technology, USA, Email: Nirwan.Ansari@njit.edu \
+Advisor: Yuanyuan Yang, Stony Brook University, USA, Email: yuanyuan.yang@stonybrook.edu \
+Advisor: Hitoshi Asaeda, National Institute of Information and Communications Technology (NICT), Japan, Email: asaeda@nict.go.jp \
+Advisor: Dijiang Huang, Arizona State University, USA, Email: dijiang@asu.edu 
 
 ### Scope and Objectives
 
@@ -24,38 +24,31 @@ In summary, this SIG will focus on the technical challenges and applications to 
 • Applications for intelligent Internet edge, such as AR/VR, IoT, 5G, cyber-physical system, smart city, vehicular system, healthcare  \
 • Intelligent edge system and networking architecture and protocols for integrating storage, computation, and communications \
 • Hardware architectures for intelligent Internet edge \
-• Applications for intelligent Internet edge, such as AR/VR, IoT, 5G, cyber-physical system, smart city, vehicular system, healthcare  \
-• Intelligent edge system and networking architecture and protocols for integrating storage, computation, and communications \
-• Hardware architectures for intelligent Internet edge \
-
-•  \ 
-•   \ 
-•   \ 
 • Software architectures and toolkits for intelligent Internet edge \ 
-• Intelligent coordination and networking between edge, fog, and cloud \ 
-• Coordination and networking among the entities in the intelligent edges \ 
-• Coordination and networking among intelligent edges \ 
-• Trust, security, privacy for intelligent Internet edge \ 
-• Accountability, reliability, and resiliency for intelligent Internet edge \ 
-• Software and hardware infrastructure for small data centers \ 
-• The construction and operations for intelligent small data centers  \ 
-• Deployment and management for intelligent Internet edge \ 
-• Machine learning, data mining and big data analytics at Internet edge \ 
-• In-network computation for future networks, inter-data center networking and 5G \ 
-• Information-centric networking with/for edge computing \ 
-• Integration of edge/fog computing with networking \ 
-• Intelligent service function/computation chaining at Internet edge \ 
-•	Collection and processing for big edge data \ 
-•	Integrating Blockchain with distributed edges and Internet finance  \ 
-•	Network function virtualization, software-defined network, and network slicing for distributed edge computing \ 
-•	In-network computations for big data, 4K/8K streaming, IoT, 5G, and AR/VR \ 
-•	Distributed artificial intelligence with/for edge networking  \ 
-•	Load balancing for intelligent Internet edges \ 
-•	Quality of services and energy efficiency for intelligent Internet edges \ 
-•	Programming models and scheduling for intelligent Internet edge \ 
-•	Storage systems for intelligent Internet edge \ 
-•	Performance monitoring, metering, modelling, and evaluations for intelligent Internet edge \ 
-•	Migration to the intelligent Internet edge \ 
+• Intelligent coordination and networking between edge, fog, and cloud \
+• Coordination and networking among the entities in the intelligent edges \
+• Coordination and networking among intelligent edges \
+• Trust, security, privacy for intelligent Internet edge \
+• Accountability, reliability, and resiliency for intelligent Internet edge \
+• Software and hardware infrastructure for small data centers \
+• The construction and operations for intelligent small data centers \
+• Deployment and management for intelligent Internet edge \
+• Machine learning, data mining and big data analytics at Internet edge \
+• In-network computation for future networks, inter-data center networking and 5G \
+• Information-centric networking with/for edge computing \
+• Integration of edge/fog computing with networking \
+• Intelligent service function/computation chaining at Internet edge \
+• Collection and processing for big edge data \
+• Integrating Blockchain with distributed edges and Internet finance \
+• Network function virtualization, software-defined network, and network slicing for distributed edge computing \
+• In-network computations for big data, 4K/8K streaming, IoT, 5G, and AR/VR \
+• Distributed artificial intelligence with/for edge networking \
+• Load balancing for intelligent Internet edges \
+• Quality of services and energy efficiency for intelligent Internet edges \
+• Programming models and scheduling for intelligent Internet edge \
+• Storage systems for intelligent Internet edge \
+• Performance monitoring, metering, modelling, and evaluations for intelligent Internet edge \
+• Migration to the intelligent Internet edge \
 
 ###  Founding Members
 
