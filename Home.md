@@ -20,24 +20,23 @@ At the Internet edge, the new computation technologies, such as big data analyti
 For intelligent Internet edge, there are many open challenges: what services should be provided at edges; how to enable the coordination and communications between the edge and the cloud; how to enable the intelligent collaborations and networking among the edges; what computations should be embedded at the entities at the edges; which entity should be enforced with the computation; how can the computations, such as big data analytics, security, AI, machine learning, blockchain, be seamlessly embedded into the edge and enable it to be efficient, trustworthy and accountable; how to fast locate the required and suitable computation entity; how to efficiently transfer data through series of computation entities; how to efficiently collect and process the big edge data; how to design system and network architectures to easily support the efficient and diverse services; how to design the hardware architecture; how to design the middleware for the edge; how to balance the working load at the edge; how to achieve ultra-low latency communications with distributed edge computations; how to define and manage the edge/fog systems; how to build and operate small data centers; how to regulate the distributed process execution; how to adapt the resources with the dynamic user demands; and how to migrate the Internet edge to the computation-enabled intelligent edge.
 
 In summary, this SIG will focus on the technical challenges and applications to enable the Internet edge to be intelligent. We envision that the intelligent Internet edge will provide more efficient support for the emerging applications. The areas of interests include, but are not limited to, the following:
-
-•	Applications for intelligent Internet edge, such as AR/VR, IoT, 5G, cyber-physical system, smart city, vehicular system, healthcare \ 
-•	Intelligent edge system and networking architecture and protocols for integrating storage, computation, and communications  \ 
-•	Hardware architectures for intelligent Internet edge  \ 
-•	Software architectures and toolkits for intelligent Internet edge \ 
-•	Intelligent coordination and networking between edge, fog, and cloud \ 
-•	Coordination and networking among the entities in the intelligent edges \ 
-•	Coordination and networking among intelligent edges \ 
-•	Trust, security, privacy for intelligent Internet edge \ 
-•	Accountability, reliability, and resiliency for intelligent Internet edge \ 
-•	Software and hardware infrastructure for small data centers \ 
-•	The construction and operations for intelligent small data centers  \ 
-•	Deployment and management for intelligent Internet edge \ 
-•	Machine learning, data mining and big data analytics at Internet edge \ 
-•	In-network computation for future networks, inter-data center networking and 5G \ 
-•	Information-centric networking with/for edge computing \ 
-•	Integration of edge/fog computing with networking \ 
-•	Intelligent service function/computation chaining at Internet edge \ 
+• Applications for intelligent Internet edge, such as AR/VR, IoT, 5G, cyber-physical system, smart city, vehicular system, healthcare \ 
+• Intelligent edge system and networking architecture and protocols for integrating storage, computation, and communications  \ 
+• Hardware architectures for intelligent Internet edge  \ 
+• Software architectures and toolkits for intelligent Internet edge \ 
+• Intelligent coordination and networking between edge, fog, and cloud \ 
+• Coordination and networking among the entities in the intelligent edges \ 
+• Coordination and networking among intelligent edges \ 
+• Trust, security, privacy for intelligent Internet edge \ 
+• Accountability, reliability, and resiliency for intelligent Internet edge \ 
+• Software and hardware infrastructure for small data centers \ 
+• The construction and operations for intelligent small data centers  \ 
+• Deployment and management for intelligent Internet edge \ 
+• Machine learning, data mining and big data analytics at Internet edge \ 
+• In-network computation for future networks, inter-data center networking and 5G \ 
+• Information-centric networking with/for edge computing \ 
+• Integration of edge/fog computing with networking \ 
+• Intelligent service function/computation chaining at Internet edge \ 
 •	Collection and processing for big edge data \ 
 •	Integrating Blockchain with distributed edges and Internet finance  \ 
 •	Network function virtualization, software-defined network, and network slicing for distributed edge computing \ 
