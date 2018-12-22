@@ -76,4 +76,4 @@ In summary, this SIG will focus on the technical challenges and applications to 
 
 
 ###  Webpages: https://github.com/IEEEITCIIE/Home/wiki
-###  Linkedin HP:  
+###  Linkedin HP: https://www.linkedin.com/groups/10413513/ 
