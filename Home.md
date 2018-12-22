@@ -1,23 +1,14 @@
 # **IEEE SIG on Intelligent Internet Edge (IIE)**
 
 Chair: Ruidong Li, National Institute of Information and Communications Technology (NICT), Japan, Email: lrd@nict.go.jp
-
 Subarea-Chair: Michele Nogueira, Federal University of Paraná, Brazil, Email: michele.nogueira@ufpr.br 
-
 Subarea-Chair: Stefan Schmid, University of Vienna, Austria, Email: stefan_schmid@univie.ac.at (Network computation, SDN)   
-
 Subarea-Chair: Rongxing Lu, University of New Brunswick, Canada, Email: RLU1@unb.ca 
-
 Subarea-Chair: Alfredo Grieco, Politecnico di Bari, Italy, Email: alfredo.grieco@poliba.it 
-
 Subarea-Chair: Ka-cheong Leung, Hongkong University, Hongkong, Email: kcleung@eee.hku.hk  
-
 Advisor: Nirwan Ansari, New Jersey Institute of Technology, USA, Email: Nirwan.Ansari@njit.edu
-
 Advisor: Yuanyuan Yang, Stony Brook University, USA, Email: yuanyuan.yang@stonybrook.edu  
-
 Advisor: Hitoshi Asaeda, National Institute of Information and Communications Technology (NICT), Japan, Email: asaeda@nict.go.jp   
-
 Advisor: Dijiang Huang, Arizona State University, USA, Email: dijiang@asu.edu  
 
 ### Scope and Objectives
