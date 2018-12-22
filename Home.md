@@ -21,6 +21,11 @@ For intelligent Internet edge, there are many open challenges: what services sho
 
 In summary, this SIG will focus on the technical challenges and applications to enable the Internet edge to be intelligent. We envision that the intelligent Internet edge will provide more efficient support for the emerging applications. The areas of interests include, but are not limited to, the following:
 
+• Networking architecture for big data  \
+• Big data with in-network computation \
+• Networking big data analysis \
+
+
 • Applications for intelligent Internet edge, such as AR/VR, IoT, 5G, cyber-physical system, smart city, vehicular system, healthcare \ 
 • Intelligent edge system and networking architecture and protocols for integrating storage, computation, and communications  \ 
 • Hardware architectures for intelligent Internet edge  \ 
