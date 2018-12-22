@@ -47,6 +47,7 @@ In summary, this SIG will focus on the technical challenges and applications to 
 • Quality of services and energy efficiency for intelligent Internet edges \
 • Programming models and scheduling for intelligent Internet edge \
 • Storage systems for intelligent Internet edge \
+• Quantum computing at intelligent edge \
 • Performance monitoring, metering, modelling, and evaluations for intelligent Internet edge \
 • Migration to the intelligent Internet edge \
 
