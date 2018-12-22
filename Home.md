@@ -80,6 +80,9 @@ In summary, this SIG will focus on the technical challenges and applications to 
 24.	Yaoqing Liu, Clarkson University, USA
 25.	Peter Muller, IBM Research GmbH, Switzerland
 26.	Jenq-Haur Wang, National Taipei University of Technology, Taiwan
+27.	Mingkui Wei, Sam Houston State University, USA
+28.	Nishanth Sastry, King's College London, U. K.
+29.	Wei Bao, University of Sydney, Australia
 
 
 ###  Webpages: https://github.com/IEEEITCIIE/Home/wiki
