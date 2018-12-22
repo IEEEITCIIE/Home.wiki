@@ -1,4 +1,5 @@
-## IEEE SIG on Big Data Intelligent Networking
+## IEEE SIG on Intelligent Internet Edge (IIE)
+
 Chair: Ruidong Li, National Institute of Information and Communications Technology (NICT), Japan, Email: lrd@nict.go.jp \
 Subarea-Chair: Michele Nogueira, Federal University of Paraná, Brazil, Email: michele.nogueira@ufpr.br \
 Subarea-Chair: Stefan Schmid, University of Vienna, Austria, Email: stefan_schmid@univie.ac.at \
