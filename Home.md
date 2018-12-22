@@ -1,4 +1,4 @@
-### **IEEE SIG on Intelligent Internet Edge (IIE)**
+# **IEEE SIG on Intelligent Internet Edge (IIE)**
 
 Chair: Ruidong Li, National Institute of Information and Communications Technology (NICT), Japan, Email: lrd@nict.go.jp
 Subarea-Chair: Michele Nogueira, Federal University of Paraná, Brazil, Email: michele.nogueira@ufpr.br 
@@ -11,7 +11,7 @@ Advisor: Yuanyuan Yang, Stony Brook University, USA, Email: yuanyuan.yang@stonyb
 Advisor: Hitoshi Asaeda, National Institute of Information and Communications Technology (NICT), Japan, Email: asaeda@nict.go.jp   
 Advisor: Dijiang Huang, Arizona State University, USA, Email: dijiang@asu.edu  
 
-# Scope and Objectives
+### Scope and Objectives
 Cloud computing provides a scalable services consumption and delivery platform and abundant resources to users. However, it is insufficient for the scenarios for fast and high-quality data retrieval, and sometimes suffers from the problems of security, reliability and availability. Therefore, it cannot satisfy the requirements from the emerging applications, such as augmented and virtual realities (AR/VR), Internet of Things (IoT), 4K/8K streaming, smart city, vehicular systems, and disaster services. Against this backdrop, there is a strong trend to move the computations from the cloud to the Internet edges closer to users.
 There are diverse possibilities for the Internet edges, which may include a variety of entities, such as small data centers, end devices, and resource-sufficient networking nodes. Fog/Edge computing is usually expected to bring the resources including storage and computation resources closer to users. For this IIE SIG, we investigate the scope where the entities at edge not only can provide the resources to the users but also can collaboratively and intelligently provide in-network storage and computing services for users. They should be investigated comprehensively from several aspects: applications, software, hardware, networking, and computation. 
 At the Internet edge, the new computation technologies, such as big data analytics, modern machine learning technology, artificial intelligence (AI), blockchain, and security processing, have the great potential to be embedded into network to enable it to be intelligent and trustworthy. On the other hand, information-centric networking (ICN), data center network, software-defined network (SDN), network function virtualization (NFV), and network slicing have emerged as the novel networking paradigms for fast and efficient delivering and retrieving data. This triggers the convergence between the emerging networking concepts and the new computation technologies to reach the vision of an intelligent Internet edge.
@@ -46,7 +46,7 @@ In summary, this SIG will focus on the technical challenges and applications to 
 •	Performance monitoring, metering, modelling, and evaluations for intelligent Internet edge
 •	Migration to the intelligent Internet edge
 
-# Founding Members
+###  Founding Members
 1.	Ruidong Li, National Institute of Information and Communications Technology (NICT), Japan
 2.	Michele Nogueira, Federal University of Paraná, Brazil
 3.	Rose Qingyang Hu, Utah State University, USA
@@ -75,5 +75,5 @@ In summary, this SIG will focus on the technical challenges and applications to 
 26.	Jenq-Haur Wang, National Taipei University of Technology, Taiwan
 
 
-# Webpages
-# Linkedin HP:  
+###  Webpages
+###  Linkedin HP:  
