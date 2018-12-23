@@ -25,7 +25,7 @@ In summary, this SIG will focus on the technical challenges and applications to 
 • Applications for intelligent Internet edge, such as AR/VR, IoT, 5G, cyber-physical system, smart city, vehicular system, healthcare  \
 • Intelligent edge system and networking architecture and protocols for integrating storage, computation, and communications \
 • Hardware architectures for intelligent Internet edge \
-• Software architectures and toolkits for intelligent Internet edge \ 
+• Software architectures and toolkits for intelligent Internet edge \
 • Intelligent coordination and networking between edge, fog, and cloud \
 • Coordination and networking among the entities in the intelligent edges \
 • Coordination and networking among intelligent edges \
