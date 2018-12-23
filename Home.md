@@ -83,6 +83,9 @@ In summary, this SIG will focus on the technical challenges and applications to 
 27.	Mingkui Wei, Sam Houston State University, USA
 28.	Nishanth Sastry, King's College London, U. K.
 29.	Wei Bao, University of Sydney, Australia
+30.	Gregorio Martinez Perez, University of Murcia, Spain
+31.	Hong-Ning Dai, Macau University of Science and Technology, Macau
+32.	Qi Li, Tsinghua University, China
 
 
 ###  Webpages: https://github.com/IEEEITCIIE/Home/wiki
