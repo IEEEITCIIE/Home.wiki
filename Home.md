@@ -91,6 +91,7 @@ In summary, this SIG will focus on the technical challenges and applications to 
 34.	Xinheng (Henry) Wang, University of West London, U. K.
 35.	Frank Li, Norwegian University of Science and Technology, Norway
 36.	Kaiping Xue, University of Science and Technology of China, China
+37.	Rami Langar, University Paris Est, France
 
 
 ###  Webpages: https://github.com/IEEEITCIIE/Home/wiki
