@@ -6,6 +6,7 @@ Subarea-Chair: Stefan Schmid, University of Vienna, Austria, Email: stefan_schmi
 Subarea-Chair: Rongxing Lu, University of New Brunswick, Canada, Email: RLU1@unb.ca \
 Subarea-Chair: Alfredo Grieco, Politecnico di Bari, Italy, Email: alfredo.grieco@poliba.it \
 Subarea-Chair: Ka-cheong Leung, Hongkong University, Hongkong, Email: kcleung@eee.hku.hk \
+Subarea-Chair: Rami Langar, University Paris Est, France, Email: rami.langar@u-pem.fr \
 Advisor: Nirwan Ansari, New Jersey Institute of Technology, USA, Email: Nirwan.Ansari@njit.edu \
 Advisor: Yuanyuan Yang, Stony Brook University, USA, Email: yuanyuan.yang@stonybrook.edu \
 Advisor: Hitoshi Asaeda, National Institute of Information and Communications Technology (NICT), Japan, Email: asaeda@nict.go.jp \
@@ -86,6 +87,10 @@ In summary, this SIG will focus on the technical challenges and applications to 
 30.	Gregorio Martinez Perez, University of Murcia, Spain
 31.	Hong-Ning Dai, Macau University of Science and Technology, Macau
 32.	Qi Li, Tsinghua University, China
+33.	Jung-Min (Jerry) Park, Virginia Tech, USA
+34.	Xinheng (Henry) Wang, University of West London, U. K.
+35.	Frank Li, Norwegian University of Science and Technology, Norway
+36.	Kaiping Xue, University of Science and Technology of China, China
 
 
 ###  Webpages: https://github.com/IEEEITCIIE/Home/wiki
