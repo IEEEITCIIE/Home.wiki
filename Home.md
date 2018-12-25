@@ -93,6 +93,8 @@ In summary, this SIG will focus on the technical challenges and applications to 
 36.	Kaiping Xue, University of Science and Technology of China, China
 37.	Rami Langar, University Paris Est, France
 38.	Kun Yang, University of Essex, U. K.
+39.	Huajie Shao, University of Illinois at Urbana-Champaign, USA
+40.	Maode Ma, Nanyang Technological University, Singapore
 
 
 ###  Webpages: https://github.com/IEEEITCIIE/Home/wiki
