@@ -96,6 +96,7 @@ In summary, this SIG will focus on the technical challenges and applications to 
 39.	Huajie Shao, University of Illinois at Urbana-Champaign, USA
 40.	Brij Gupta, National Institute of Technology Kurukshetra, India
 41.	Maode Ma, Nanyang Technological University, Singapore
+42.	Avi (Avigdor) Gal, Israel Institute of Technology, Israel
 
 
 ###  Webpages: https://github.com/IEEEITCIIE/Home/wiki
