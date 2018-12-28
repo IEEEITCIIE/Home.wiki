@@ -100,6 +100,7 @@ In summary, this SIG will focus on the technical challenges and applications to 
 42.	Brij Gupta, National Institute of Technology Kurukshetra, India
 43.	Maode Ma, Nanyang Technological University, Singapore
 44.	Avi (Avigdor) Gal, Israel Institute of Technology, Israel
+45.	Burak Kantarci, University of Ottawa, Canada
 
 
 
