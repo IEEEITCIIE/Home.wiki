@@ -9,6 +9,7 @@ Subarea-Chair: Ka-cheong Leung, Hongkong University, Hongkong, Email: kcleung@ee
 Subarea-Chair: Rami Langar, University Paris Est, France, Email: rami.langar@u-pem.fr \
 Advisor: Nirwan Ansari, New Jersey Institute of Technology, USA, Email: Nirwan.Ansari@njit.edu \
 Advisor: Yuanyuan Yang, Stony Brook University, USA, Email: yuanyuan.yang@stonybrook.edu \
+Advisor: Yi Qian, University of Nebraska–Lincoln, USA, email: yqian2@unl.edu \
 Advisor: Hitoshi Asaeda, National Institute of Information and Communications Technology (NICT), Japan, Email: asaeda@nict.go.jp \
 Advisor: Dijiang Huang, Arizona State University, USA, Email: dijiang@asu.edu 
 
