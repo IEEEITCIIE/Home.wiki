@@ -7,6 +7,7 @@ Subarea-Chair: Rongxing Lu, University of New Brunswick, Canada, Email: RLU1@unb
 Subarea-Chair: Alfredo Grieco, Politecnico di Bari, Italy, Email: alfredo.grieco@poliba.it \
 Subarea-Chair: Ka-cheong Leung, Hongkong University, Hongkong, Email: kcleung@eee.hku.hk \
 Subarea-Chair: Rami Langar, University Paris Est, France, Email: rami.langar@u-pem.fr \
+Advisor: Thomas Hou, Virginia Tech, USA, Email: thou@vt.edu \
 Advisor: Nirwan Ansari, New Jersey Institute of Technology, USA, Email: Nirwan.Ansari@njit.edu \
 Advisor: Yuanyuan Yang, Stony Brook University, USA, Email: yuanyuan.yang@stonybrook.edu \
 Advisor: Yi Qian, University of Nebraska–Lincoln, USA, email: yqian2@unl.edu \
@@ -75,32 +76,33 @@ In summary, this SIG will focus on the technical challenges and applications to 
 17.	Thierry Turletti, INRIA, France
 18.	Wan Du, University of California, Merced, USA
 19.	Paul S Pang, Unitec Institute of Technology, New Zealand
-20.	Lisong Xu, University of Nebraska at Lincoln, USA
-21.	Hamada Alshaer, The University of Edinburgh, U.K.
-22.	Zhuo Lu, University of South Florida, USA
-23.	Alex Sim, Lawrence Berkeley National Laboratory, USA
-24.	Yaoqing Liu, Clarkson University, USA
-25.	Peter Muller, IBM Research GmbH, Switzerland
-26.	Jenq-Haur Wang, National Taipei University of Technology, Taiwan
-27.	Mingkui Wei, Sam Houston State University, USA
-28.	Nishanth Sastry, King's College London, U. K.
-29.	Wei Bao, University of Sydney, Australia
-30.	Gregorio Martinez Perez, University of Murcia, Spain
-31.	Hong-Ning Dai, Macau University of Science and Technology, Macau
-32.	Qi Li, Tsinghua University, China
-33.	Jung-Min (Jerry) Park, Virginia Tech, USA
-34.	Xinheng (Henry) Wang, University of West London, U. K.
-35.	Yi Qian, University of Nebraska–Lincoln, USA
-36.	Frank Li, Norwegian University of Science and Technology, Norway
-37.	Kaiping Xue, University of Science and Technology of China, China
-38.	Rami Langar, University Paris Est, France
-39.	Kun Yang, University of Essex, U. K.
-40.	Tarik Taleb, Aalto University, Finland
-41.	Huajie Shao, University of Illinois at Urbana-Champaign, USA
-42.	Brij Gupta, National Institute of Technology Kurukshetra, India
-43.	Maode Ma, Nanyang Technological University, Singapore
-44.	Avi (Avigdor) Gal, Israel Institute of Technology, Israel
-45.	Burak Kantarci, University of Ottawa, Canada
+20.	Thomas Hou, Virginia Tech, USA
+21.	Lisong Xu, University of Nebraska at Lincoln, USA
+22.	Hamada Alshaer, The University of Edinburgh, U.K.
+23.	Zhuo Lu, University of South Florida, USA
+24.	Alex Sim, Lawrence Berkeley National Laboratory, USA
+25.	Yaoqing Liu, Clarkson University, USA
+26.	Peter Muller, IBM Research GmbH, Switzerland
+27.	Jenq-Haur Wang, National Taipei University of Technology, Taiwan
+28.	Mingkui Wei, Sam Houston State University, USA
+29.	Nishanth Sastry, King's College London, U. K.
+30.	Wei Bao, University of Sydney, Australia
+31.	Gregorio Martinez Perez, University of Murcia, Spain
+32.	Hong-Ning Dai, Macau University of Science and Technology, Macau
+33.	Qi Li, Tsinghua University, China
+34.	Jung-Min (Jerry) Park, Virginia Tech, USA
+35.	Xinheng (Henry) Wang, University of West London, U. K.
+36.	Yi Qian, University of Nebraska–Lincoln, USA
+37.	Frank Li, Norwegian University of Science and Technology, Norway
+38.	Kaiping Xue, University of Science and Technology of China, China
+39.	Rami Langar, University Paris Est, France
+40.	Kun Yang, University of Essex, U. K.
+41.	Tarik Taleb, Aalto University, Finland
+42.	Huajie Shao, University of Illinois at Urbana-Champaign, USA
+43.	Brij Gupta, National Institute of Technology Kurukshetra, India
+44.	Maode Ma, Nanyang Technological University, Singapore
+45.	Avi (Avigdor) Gal, Israel Institute of Technology, Israel
+46.	Burak Kantarci, University of Ottawa, Canada
 
 
 
