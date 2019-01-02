@@ -25,16 +25,16 @@ For intelligent Internet edge, there are many open challenges: what services sho
 
 In summary, this SIG will focus on the technical challenges and applications to enable the Internet edge to be intelligent. We envision that the intelligent Internet edge will provide more efficient support for the emerging applications. The areas of interests include, but are not limited to, the following:
 
-•	Intelligent edge system and networking architecture and protocols for integrating storage, computation, and communications 
-•	Intelligent coordination and networking between edge, fog, and cloud
-•	Hardware architectures for intelligent Internet edge 
-•	Software architectures and toolkits for intelligent Internet edge
-•	Coordination and networking among intelligent edges
-•	Coordination and networking among the entities in the intelligent edges 
-•	Integration of edge/fog computing with networking
-•	Migration to the intelligent Internet edge
-•	Intelligent service function/computation chaining
-•	Network function virtualization, software-defined network, and network slicing for distributed computations
+•	Intelligent edge system and networking architecture and protocols for integrating storage, computation, and communications \
+•	Intelligent coordination and networking between edge, fog, and cloud \
+•	Hardware architectures for intelligent Internet edge \
+•	Software architectures and toolkits for intelligent Internet edge \
+•	Coordination and networking among intelligent edges \
+•	Coordination and networking among the entities in the intelligent edges \
+•	Integration of edge/fog computing with networking \
+•	Migration to the intelligent Internet edge \
+•	Intelligent service function/computation chaining \
+•	Network function virtualization, software-defined network, and network slicing for distributed computations \
 •	Information-centric networking with/for computation
 •	In-network computation for future networks, inter-data center networking and 5G
 •	In-network computations for big data, 4K/8K streaming, IoT, 5G, and AR/VR
