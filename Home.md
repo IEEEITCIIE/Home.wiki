@@ -35,24 +35,24 @@ In summary, this SIG will focus on the technical challenges and applications to 
 •	Migration to the intelligent Internet edge \
 •	Intelligent service function/computation chaining \
 •	Network function virtualization, software-defined network, and network slicing for distributed computations \
-•	Information-centric networking with/for computation
-•	In-network computation for future networks, inter-data center networking and 5G
-•	In-network computations for big data, 4K/8K streaming, IoT, 5G, and AR/VR
-•	Trust, security, privacy for intelligent Internet edge
-•	Accountability, reliability, and resiliency for intelligent Internet edge
-•	Quality of services and energy efficiency for intelligent Internet edges
-•	Programming models and scheduling for intelligent Internet edge
-•	Storage systems for intelligent Internet edge
-•	Load balancing for intelligent Internet edges
-•	Distributed artificial intelligence with/for edge networking 
-•	Integrating Blockchain with distributed edges and Internet finance
-•	Software and hardware infrastructure for small data centers
-•	The construction and operations for intelligent small data centers
-•	Machine learning, data mining and big data analytics in networking
-•	Collection and processing for big network data
-•	Applications for intelligent Internet edge, such as AR/VR, IoT, 5G, cyber-physical system, smart city, vehicular system, healthcare
-•	Quantum computing at intelligent edge
-•	Deployment and management for intelligent Internet edge
+•	Information-centric networking with/for computation \
+•	In-network computation for future networks, inter-data center networking and 5G \
+•	In-network computations for big data, 4K/8K streaming, IoT, 5G, and AR/VR \
+•	Trust, security, privacy for intelligent Internet edge \
+•	Accountability, reliability, and resiliency for intelligent Internet edge \
+•	Quality of services and energy efficiency for intelligent Internet edges \
+•	Programming models and scheduling for intelligent Internet edge \
+•	Storage systems for intelligent Internet edge \
+•	Load balancing for intelligent Internet edges \
+•	Distributed artificial intelligence with/for edge networking \
+•	Integrating Blockchain with distributed edges and Internet finance \
+•	Software and hardware infrastructure for small data centers \
+•	The construction and operations for intelligent small data centers \
+•	Machine learning, data mining and big data analytics in networking \
+•	Collection and processing for big network data \
+•	Applications for intelligent Internet edge, such as AR/VR, IoT, 5G, cyber-physical system, smart city, vehicular system, healthcare \
+•	Quantum computing at intelligent edge \
+•	Deployment and management for intelligent Internet edge \
 •	Performance monitoring, metering, modelling, and evaluations for intelligent Internet edge
 
 ###  Founding Members
