@@ -105,7 +105,8 @@ In summary, this SIG will focus on the technical challenges and applications to 
 46.	Burak Kantarci, University of Ottawa, Canada
 47.	Hongyi Wu, Old Dominion University, USA
 48.	Mohammad Aazam, Carnegie Mellon University, USA
-49.	Renato Lo Cigno, University of Trento, Italy
+49.	Xinyu Que, IBM T. J. Watson Research Center, USA
+50.	Renato Lo Cigno, University of Trento, Italy
 
 
 ###  Webpages: https://github.com/IEEEITCIIE/Home/wiki
