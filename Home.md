@@ -109,6 +109,7 @@ In summary, this SIG will focus on the technical challenges and applications to 
 49.	Paolo Bellavista, University of Bologna, Italy
 50.	Xinyu Que, IBM T. J. Watson Research Center, USA
 51.	Renato Lo Cigno, University of Trento, Italy
+52.	Mingyue Ji, University of Utah, USA
 
 
 ###  Webpages: https://github.com/IEEEITCIIE/Home/wiki
