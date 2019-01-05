@@ -7,6 +7,7 @@ Subarea-Chair: Rongxing Lu, University of New Brunswick, Canada, Email: RLU1@unb
 Subarea-Chair: Alfredo Grieco, Politecnico di Bari, Italy, Email: alfredo.grieco@poliba.it \
 Subarea-Chair: Ka-cheong Leung, Hongkong University, Hongkong, Email: kcleung@eee.hku.hk \
 Subarea-Chair: Rami Langar, University Paris Est, France, Email: rami.langar@u-pem.fr \
+Subarea-Chair: Paolo Bellavista, University of Bologna, Italy, Email: paolo.bellavista@unibo.it \
 Advisor: Thomas Hou, Virginia Tech, USA, Email: thou@vt.edu \
 Advisor: Nirwan Ansari, New Jersey Institute of Technology, USA, Email: Nirwan.Ansari@njit.edu \
 Advisor: Yuanyuan Yang, Stony Brook University, USA, Email: yuanyuan.yang@stonybrook.edu \
@@ -105,8 +106,9 @@ In summary, this SIG will focus on the technical challenges and applications to 
 46.	Burak Kantarci, University of Ottawa, Canada
 47.	Hongyi Wu, Old Dominion University, USA
 48.	Mohammad Aazam, Carnegie Mellon University, USA
-49.	Xinyu Que, IBM T. J. Watson Research Center, USA
-50.	Renato Lo Cigno, University of Trento, Italy
+49.	Paolo Bellavista, University of Bologna, Italy
+50.	Xinyu Que, IBM T. J. Watson Research Center, USA
+51.	Renato Lo Cigno, University of Trento, Italy
 
 
 ###  Webpages: https://github.com/IEEEITCIIE/Home/wiki
