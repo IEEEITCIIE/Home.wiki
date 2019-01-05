@@ -112,5 +112,5 @@ In summary, this SIG will focus on the technical challenges and applications to 
 52.	Mingyue Ji, University of Utah, USA
 
 
-###  Webpages: https://github.com/IEEEITCIIE/Home/wiki
+###  Webpage: https://github.com/IEEEITCIIE/Home/wiki
 ###  Linkedin Group: https://www.linkedin.com/groups/10413513/ 
