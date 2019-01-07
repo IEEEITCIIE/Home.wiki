@@ -94,7 +94,7 @@ In summary, this SIG will focus on the technical challenges and applications to 
 34.	Jung-Min (Jerry) Park, Virginia Tech, USA
 35.	Xinheng (Henry) Wang, University of West London, U. K.
 36.	Yi Qian, University of Nebraska–Lincoln, USA
-37.	Frank Li, Norwegian University of Science and Technology, Norway
+37.	Frank Li, University of Agder, Norway
 38.	Kaiping Xue, University of Science and Technology of China, China
 39.	Rami Langar, University Paris Est, France
 40.	Kun Yang, University of Essex, U. K.
