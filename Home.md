@@ -111,6 +111,7 @@ In summary, this SIG will focus on the technical challenges and applications to 
 51.	Renato Lo Cigno, University of Trento, Italy
 52.	Mingyue Ji, University of Utah, USA
 53.	Kandaraj Piamrat, University of Nantes, France
+54.	Ke Xu, Tsinghua University, China
 
 
 ###  Webpage: https://github.com/IEEEITCIIE/Home/wiki
