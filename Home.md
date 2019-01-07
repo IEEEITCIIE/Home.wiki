@@ -110,8 +110,8 @@ In summary, this SIG will focus on the technical challenges and applications to 
 50.	Xinyu Que, IBM T. J. Watson Research Center, USA
 51.	Renato Lo Cigno, University of Trento, Italy
 52.	Mingyue Ji, University of Utah, USA
-53.	Kandaraj Piamrat, University of Nantes, France
-54.	Ke Xu, Tsinghua University, China
+53.	Ke Xu, Tsinghua University, China
+54.	Kandaraj Piamrat, University of Nantes, France
 
 
 ###  Webpage: https://github.com/IEEEITCIIE/Home/wiki
