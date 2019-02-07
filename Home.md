@@ -120,10 +120,10 @@ In summary, this SIG will focus on the technical challenges and applications to 
 
 
 ---------------------------Related Activities-----------------------------------------------
-##  IEEE Network Magazine SI on Big Data Intelligent Networking: 
+###  IEEE Network Magazine SI on Big Data Intelligent Networking: 
 https://www.comsoc.org/publications/magazines/ieee-network/cfp/big-data-intelligent-networking
 
-##  Transactions on Emerging Telecommunications Technologies (ETT)
+###  Transactions on Emerging Telecommunications Technologies (ETT)
 Special Issue on Intelligent Resource Management in Cloud Computing and Networking: 
 https://wol-prod-cdn.literatumonline.com/pb-assets/assets/21613915/Intelligent%20Resource%20Management%20in%20Cloud%20Computing%20and%20Networking.pdf
 
