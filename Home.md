@@ -117,6 +117,8 @@ In summary, this SIG will focus on the technical challenges and applications to 
 ###  Webpage: https://github.com/IEEEITCIIE/Home/wiki
 ###  Linkedin Group: https://www.linkedin.com/groups/10413513/ 
 
+
+
 ---------------------------Related Activities-----------------------------------------------
 ###  IEEE Network Magazine SI on Big Data Intelligent Networking: 
 https://www.comsoc.org/publications/magazines/ieee-network/cfp/big-data-intelligent-networking
