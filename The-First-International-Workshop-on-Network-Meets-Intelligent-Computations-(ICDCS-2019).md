@@ -45,13 +45,16 @@ Ruidong Li, National Institute of Information and Communications Technology (NIC
 
 Michele Nogueira, Federal University of Paraná, Brazil
 
-Web Chair
+
+Web Chair:
 
 Ka-cheong Leung, Hongkong University
 
-Publicity Chair
+
+Publicity Chair:
 
 Moayad Aloqaily, Gnowit Inc. Ottawa, Canada
+
 
 Steering Committee:
 
@@ -62,6 +65,7 @@ Nirwan Ansari, New Jersey Institute of Technology, USA
 Hitoshi Asaeda, NICT, Japan 
 
 Xiaoming Fu, University of Gottingen, Germany
+
 
 ### Important Dates
 
