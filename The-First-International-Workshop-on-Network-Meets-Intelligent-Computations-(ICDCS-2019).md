@@ -37,26 +37,39 @@ Submission link: https://easychair.org/conferences/submission_new.cgi?a=21057181
 
 ### Committee:
 
-Technical Program Chairs:
+Technical Program Committee Chairs:
+
 Dijiang Huang, Arizona State University, USA 
+
 Ruidong Li, National Institute of Information and Communications Technology (NICT), Japan
+
 Michele Nogueira, Federal University of Paraná, Brazil
 
 Web Chair
+
 Ka-cheong Leung, Hongkong University
 
 Publicity Chair
+
 Moayad Aloqaily, Gnowit Inc. Ottawa, Canada
 
 Steering Committee:
+
 Jie Li, Shanghai Jiao Tong University, China
+
 Nirwan Ansari, New Jersey Institute of Technology, USA
+
 Hitoshi Asaeda, NICT, Japan 
+
 Xiaoming Fu, University of Gottingen, Germany
 
 ### Important Dates
-Paper submission deadline: March 15, 2019
-Author notification: April 25, 2019
-Camera ready: May 10, 2019
-Conference and Workshops: July 7-10, 2019
+
+**Paper submission deadline: March 15, 2019**
+
+**Author notification: April 25, 2019**
+
+**Camera ready: May 10, 2019**
+
+**Conference and Workshops: July 7-10, 2019**
 
