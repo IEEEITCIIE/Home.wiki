@@ -113,6 +113,7 @@ In summary, this SIG will focus on the technical challenges and applications to 
 53.	Ke Xu, Tsinghua University, China
 54.	Kandaraj Piamrat, University of Nantes, France
 55. Alexander Willner, Technical University Berlin, Germany
+56. Ryoichi Shinkuma, Kyoto University, Japan
 
 
 ###  Webpage: https://github.com/IEEEITCIIE/Home/wiki
