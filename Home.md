@@ -11,7 +11,8 @@ Subarea-Chair: Paolo Bellavista, University of Bologna, Italy, Email: paolo.bell
 Advisor: Thomas Hou, Virginia Tech, USA, Email: thou@vt.edu \
 Advisor: Nirwan Ansari, New Jersey Institute of Technology, USA, Email: Nirwan.Ansari@njit.edu \
 Advisor: Yuanyuan Yang, Stony Brook University, USA, Email: yuanyuan.yang@stonybrook.edu \
-Advisor: Yi Qian, University of Nebraska–Lincoln, USA, email: yqian2@unl.edu \
+Advisor: Yi Qian, University of Nebraska–Lincoln, USA, Email: yqian2@unl.edu \
+Advisor: Xianbin Wang, Western University, Canada, Email: xianbin.wang@uwo.ca \
 Advisor: Hitoshi Asaeda, National Institute of Information and Communications Technology (NICT), Japan, Email: asaeda@nict.go.jp \
 Advisor: Dijiang Huang, Arizona State University, USA, Email: dijiang@asu.edu 
 
