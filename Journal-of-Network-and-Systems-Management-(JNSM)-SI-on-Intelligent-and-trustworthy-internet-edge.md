@@ -26,7 +26,7 @@ Topics of interest include, but not limited to:  \
  Management framework for intelligent secure Internet edge  \
  Security performance monitoring, measurements, modelling, and evaluations for intelligent Internet edge  \
  SDN/NFV security architectures and applications for Internet edge  \
- Security mechanisms in wireless SDN/NFV \
+ Security mechanisms in wireless SDN/NFV 
 
 Guest editors
 
