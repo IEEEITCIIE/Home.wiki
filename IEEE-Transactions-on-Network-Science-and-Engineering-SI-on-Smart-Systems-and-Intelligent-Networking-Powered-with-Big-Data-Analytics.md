@@ -22,7 +22,7 @@ Information-centric networking and software-defined network for big data  \
 Network function virtualization and network slicing for big data  \
 Edge, fog, and mobile edge computing for big data  \
 Blockchain with big data networking  \
-Distributed artificial intelligence with networking  \
+Distributed artificial intelligence with networking  
 
 Submission Guidelines  \
 Prospective authors are invited to submit their manuscripts electronically, adhering to the IEEE Transactions on Network Science and Engineering guidelines. Note that the page limit is the same as that of regular papers. Please submit your papers through the online system (https://mc.manuscriptcentral.com/tnse-cs) and be sure to select the special issue or special section name. Manuscripts should not be published or currently submitted for publication elsewhere. Please submit only full papers intended for review, not abstracts, to the ScholarOne portal. If requested, abstracts should be sent by e-mail to the Guest Editors directly.
